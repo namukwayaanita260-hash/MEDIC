@@ -1,1 +1,27 @@
-.venv/
+# --- Python Virtual Environments ---
+# If you named your virtual environment 'venv', this hides it
+venv/
+env/
+ENV/
+.env/
+
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- IDE/Editor Settings ---
+# If you use VS Code, PyCharm, or Jupyter
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# --- Secrets & Environment Variables ---
+# Never share your API keys or database passwords!
+.env
+.flaskenv
+
+# --- OS Specific Files ---
+# Ignore Windows system files
+Thumbs.db
+Desktop.init
